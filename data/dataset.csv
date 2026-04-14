@@ -1,0 +1,501 @@
+packet_size,failed_logins,request_rate,attack_type
+1692,13,997,DoS
+2904,6,496,Probe
+4429,11,941,DoS
+4121,5,429,Probe
+4172,7,644,Probe
+1697,8,514,Probe
+4359,23,319,Brute Force
+3072,1,415,Probe
+3667,5,705,Probe
+3611,11,187,Normal
+3876,6,983,DoS
+2818,16,90,Brute Force
+4527,9,218,Normal
+4049,28,149,Brute Force
+3257,27,695,Brute Force
+1789,27,385,Brute Force
+2458,14,789,Probe
+1650,14,893,DoS
+3923,27,631,Brute Force
+3989,22,217,Brute Force
+482,17,111,Brute Force
+2239,15,351,Probe
+3212,27,502,Brute Force
+1767,0,989,DoS
+510,29,415,Brute Force
+3992,27,761,Brute Force
+994,17,792,Brute Force
+2258,10,166,Normal
+4656,8,107,Normal
+4993,26,366,Brute Force
+2989,4,185,Normal
+4550,12,147,Normal
+4064,11,249,Normal
+764,22,357,Brute Force
+4949,17,631,Brute Force
+3418,9,455,Probe
+1863,22,444,Brute Force
+4501,17,94,Brute Force
+2837,13,866,DoS
+1838,24,332,Brute Force
+4864,28,531,Brute Force
+3108,24,322,Brute Force
+3561,19,627,Brute Force
+1310,6,130,Normal
+1946,11,469,Probe
+1352,0,675,Probe
+3343,15,200,Normal
+747,13,188,Normal
+3650,15,385,Probe
+204,18,889,DoS
+4790,15,982,DoS
+864,14,794,Probe
+423,3,975,DoS
+105,12,478,Probe
+4401,27,740,Brute Force
+663,5,692,Probe
+3647,18,224,Brute Force
+868,27,857,DoS
+4887,27,753,Brute Force
+2288,5,285,Normal
+3479,13,117,Normal
+937,1,496,Probe
+4270,2,279,Normal
+4841,24,531,Brute Force
+589,28,926,DoS
+3673,22,544,Brute Force
+3096,20,802,DoS
+4314,27,806,DoS
+2036,17,104,Brute Force
+3720,19,354,Brute Force
+3672,22,512,Brute Force
+2654,16,857,DoS
+4009,17,318,Brute Force
+2423,27,986,DoS
+4281,16,153,Brute Force
+3294,13,637,Probe
+693,18,318,Brute Force
+4765,21,672,Brute Force
+555,16,426,Brute Force
+2288,25,899,DoS
+3250,19,527,Brute Force
+3099,9,877,DoS
+2758,2,140,Normal
+3199,15,92,Normal
+2693,12,643,Probe
+2695,25,694,Brute Force
+2523,24,366,Brute Force
+3507,18,914,DoS
+3301,6,302,Probe
+456,5,283,Normal
+4579,2,662,Probe
+4933,21,560,Brute Force
+2481,0,436,Probe
+2533,15,159,Normal
+4074,7,172,Normal
+2748,7,728,Probe
+4576,19,257,Brute Force
+874,7,500,Probe
+1988,13,400,Probe
+4436,19,271,Brute Force
+4197,15,284,Normal
+1836,4,533,Probe
+1666,21,513,Brute Force
+238,10,72,Normal
+4676,16,491,Brute Force
+3263,14,778,Probe
+1472,19,943,DoS
+2634,8,285,Normal
+2848,19,311,Brute Force
+3743,6,251,Normal
+4736,22,831,DoS
+2739,18,349,Brute Force
+1238,29,642,Brute Force
+1684,24,161,Brute Force
+4613,26,938,DoS
+3043,19,208,Brute Force
+140,15,935,DoS
+3000,12,943,DoS
+2727,11,656,Probe
+258,12,326,Probe
+1577,8,740,Probe
+4486,16,315,Brute Force
+4426,9,671,Probe
+3315,14,998,DoS
+3602,20,982,DoS
+938,14,105,Normal
+3041,10,359,Probe
+4934,14,547,Probe
+1828,6,172,Normal
+420,26,875,DoS
+177,15,543,Probe
+2104,4,484,Probe
+1655,5,646,Probe
+2198,16,168,Brute Force
+4680,16,333,Brute Force
+4688,7,331,Probe
+1425,28,366,Brute Force
+3546,29,190,Brute Force
+4533,0,118,Normal
+1705,29,756,Brute Force
+3835,11,519,Probe
+1804,5,345,Probe
+1555,3,508,Probe
+3629,0,727,Probe
+3284,24,689,Brute Force
+2065,26,596,Brute Force
+647,15,286,Normal
+3841,11,832,DoS
+3301,29,774,Brute Force
+1348,26,383,Brute Force
+2091,24,361,Brute Force
+3943,15,645,Probe
+346,7,449,Probe
+4406,7,264,Normal
+3684,7,542,Probe
+1223,17,478,Brute Force
+2226,0,998,DoS
+2959,19,436,Brute Force
+4096,23,287,Brute Force
+1922,14,874,DoS
+4796,5,601,Probe
+1107,26,900,DoS
+1155,16,896,DoS
+2252,6,420,Probe
+3223,27,743,Brute Force
+513,12,847,DoS
+377,18,217,Brute Force
+1113,9,401,Probe
+1884,26,915,DoS
+1602,26,328,Brute Force
+657,15,564,Probe
+1381,26,413,Brute Force
+3551,8,320,Probe
+1605,4,441,Probe
+1352,13,459,Probe
+4203,11,577,Probe
+2183,0,610,Probe
+2502,23,550,Brute Force
+4738,8,887,DoS
+636,20,142,Brute Force
+134,20,380,Brute Force
+1127,16,662,Brute Force
+3881,25,608,Brute Force
+3325,15,286,Normal
+1528,7,338,Probe
+1952,26,636,Brute Force
+4355,7,955,DoS
+369,13,765,Probe
+4325,9,799,Probe
+4549,18,152,Brute Force
+4668,21,512,Brute Force
+1648,25,141,Brute Force
+4592,4,689,Probe
+4491,7,410,Probe
+658,15,693,Probe
+1296,8,757,Probe
+2127,24,969,DoS
+4183,25,684,Brute Force
+617,23,624,Brute Force
+2087,12,710,Probe
+1366,24,715,Brute Force
+2143,2,178,Normal
+1504,16,756,Brute Force
+4816,16,150,Brute Force
+1480,7,926,DoS
+2559,23,392,Brute Force
+4667,9,339,Probe
+221,17,86,Brute Force
+4942,11,867,DoS
+4961,24,164,Brute Force
+1068,15,274,Normal
+606,11,217,Normal
+305,24,315,Brute Force
+4645,2,552,Probe
+3863,18,858,DoS
+183,21,223,Brute Force
+3289,10,329,Probe
+3811,25,988,DoS
+3573,18,585,Brute Force
+4530,16,525,Brute Force
+2794,25,133,Brute Force
+2811,17,201,Brute Force
+3960,7,390,Probe
+2236,28,620,Brute Force
+1930,18,855,DoS
+4601,19,297,Brute Force
+3310,14,881,DoS
+3482,0,281,Normal
+3567,25,809,DoS
+1057,4,417,Probe
+4924,18,360,Brute Force
+3012,26,912,DoS
+165,3,88,Normal
+1735,24,210,Brute Force
+3470,13,261,Normal
+2205,16,770,Brute Force
+4849,19,232,Brute Force
+4039,13,911,DoS
+2599,8,219,Normal
+2572,17,621,Brute Force
+2048,10,231,Normal
+1700,23,732,Brute Force
+446,2,778,Probe
+3642,10,836,DoS
+441,7,169,Normal
+4711,11,744,Probe
+1149,20,945,DoS
+2741,23,223,Brute Force
+4910,12,485,Probe
+3737,0,949,DoS
+3075,28,185,Brute Force
+3526,0,960,DoS
+1936,26,68,Brute Force
+1979,23,552,Brute Force
+4240,26,557,Brute Force
+4838,17,261,Brute Force
+1255,28,485,Brute Force
+2998,10,181,Normal
+3939,3,253,Normal
+2809,24,102,Brute Force
+3438,15,762,Probe
+4227,25,601,Brute Force
+3997,28,545,Brute Force
+638,16,250,Brute Force
+2120,15,775,Probe
+4805,26,237,Brute Force
+4986,12,368,Probe
+631,8,888,DoS
+4024,27,290,Brute Force
+1412,6,837,DoS
+4846,21,959,DoS
+2368,11,817,DoS
+3268,28,995,DoS
+2306,27,628,Brute Force
+880,11,95,Normal
+4410,4,538,Probe
+4485,15,428,Probe
+1146,10,414,Probe
+2262,12,810,DoS
+2686,10,402,Probe
+193,23,659,Brute Force
+3941,3,240,Normal
+4831,24,77,Brute Force
+281,3,723,Probe
+2144,4,150,Normal
+969,2,768,Probe
+660,14,551,Probe
+3977,5,724,Probe
+1571,1,246,Normal
+4977,20,671,Brute Force
+691,28,116,Brute Force
+2410,24,389,Brute Force
+1087,13,99,Normal
+4410,1,749,Probe
+4552,27,385,Brute Force
+4587,0,513,Probe
+1504,29,759,Brute Force
+2675,28,516,Brute Force
+3994,21,754,Brute Force
+756,15,176,Normal
+4058,13,200,Normal
+1574,22,935,DoS
+2774,29,682,Brute Force
+2992,11,719,Probe
+3862,9,63,Normal
+3601,7,395,Probe
+974,5,87,Normal
+687,16,571,Brute Force
+379,27,386,Brute Force
+4647,13,149,Normal
+1677,17,719,Brute Force
+1373,14,507,Probe
+1812,7,264,Normal
+4982,23,309,Brute Force
+4584,11,530,Probe
+3660,6,834,DoS
+3037,22,350,Brute Force
+1082,11,677,Probe
+4475,7,712,Probe
+4207,0,456,Probe
+676,20,986,DoS
+3324,7,757,Probe
+3168,1,464,Probe
+644,2,829,DoS
+2240,13,721,Probe
+3265,10,213,Normal
+2525,22,599,Brute Force
+2651,8,536,Probe
+852,8,779,Probe
+2043,3,311,Probe
+877,29,92,Brute Force
+2696,2,295,Normal
+4627,27,291,Brute Force
+3826,26,425,Brute Force
+887,2,206,Normal
+175,26,774,Brute Force
+884,21,187,Brute Force
+3434,5,413,Probe
+3701,6,608,Probe
+3711,14,566,Probe
+490,13,193,Normal
+680,3,467,Probe
+1314,16,208,Brute Force
+997,0,627,Probe
+4757,27,160,Brute Force
+2939,1,200,Normal
+2128,16,368,Brute Force
+363,12,914,DoS
+1024,25,266,Brute Force
+1061,17,367,Brute Force
+2452,16,442,Brute Force
+4343,4,162,Normal
+3406,16,853,DoS
+3213,13,155,Normal
+1943,25,908,DoS
+450,17,50,Brute Force
+860,25,360,Brute Force
+2335,12,813,DoS
+1837,18,237,Brute Force
+3240,16,104,Brute Force
+3460,8,270,Normal
+239,1,420,Probe
+3394,22,977,DoS
+4416,8,159,Normal
+446,4,320,Probe
+255,0,553,Probe
+3723,22,731,Brute Force
+2176,10,435,Probe
+999,14,881,DoS
+331,19,958,DoS
+4097,19,638,Brute Force
+2653,15,489,Probe
+1332,28,92,Brute Force
+3566,15,254,Normal
+4337,2,332,Probe
+4378,15,698,Probe
+584,12,863,DoS
+3835,6,53,Normal
+2836,10,876,DoS
+908,26,362,Brute Force
+1288,12,642,Probe
+2442,4,249,Normal
+1538,26,320,Brute Force
+906,22,617,Brute Force
+3726,13,362,Probe
+1172,16,548,Brute Force
+1337,5,389,Probe
+1685,27,854,DoS
+1416,27,359,Brute Force
+1773,15,223,Normal
+3937,23,365,Brute Force
+4938,16,422,Brute Force
+591,1,413,Probe
+4377,17,356,Brute Force
+1756,9,571,Probe
+4735,22,847,DoS
+1523,10,86,Normal
+263,19,873,DoS
+4700,20,483,Brute Force
+2183,8,493,Probe
+854,20,798,Brute Force
+544,1,683,Probe
+4151,20,575,Brute Force
+1912,3,712,Probe
+4973,17,147,Brute Force
+4285,1,494,Probe
+1985,11,753,Probe
+3612,16,594,Brute Force
+419,15,875,DoS
+113,24,82,Brute Force
+4334,16,561,Brute Force
+2274,18,515,Brute Force
+3938,0,288,Normal
+4521,28,199,Brute Force
+4010,9,835,DoS
+4993,26,849,DoS
+278,7,453,Probe
+1577,19,607,Brute Force
+1835,29,957,DoS
+4638,7,475,Probe
+4518,20,282,Brute Force
+4710,12,178,Normal
+2273,16,854,DoS
+110,20,961,DoS
+1402,21,445,Brute Force
+609,0,944,DoS
+4298,1,702,Probe
+648,29,946,DoS
+2236,5,529,Probe
+1021,15,215,Normal
+4386,28,294,Brute Force
+332,26,776,Brute Force
+2700,15,888,DoS
+1556,21,535,Brute Force
+2973,20,275,Brute Force
+3022,12,612,Probe
+821,28,446,Brute Force
+2593,19,106,Brute Force
+1138,7,764,Probe
+4555,7,284,Normal
+3012,15,158,Normal
+2523,3,864,DoS
+596,12,664,Probe
+4183,28,568,Brute Force
+1274,1,311,Probe
+3297,18,159,Brute Force
+2647,10,798,Probe
+4390,26,953,DoS
+3080,19,731,Brute Force
+4245,18,811,DoS
+4517,1,896,DoS
+4765,12,277,Normal
+582,11,962,DoS
+869,22,928,DoS
+3198,0,171,Normal
+4360,9,621,Probe
+4185,28,988,DoS
+4809,3,436,Probe
+3184,13,691,Probe
+1730,4,421,Probe
+4559,27,438,Brute Force
+4045,11,596,Probe
+4167,19,717,Brute Force
+4254,23,270,Brute Force
+4869,7,555,Probe
+1345,9,713,Probe
+3801,3,194,Normal
+1730,3,700,Probe
+1686,27,611,Brute Force
+129,27,182,Brute Force
+3213,12,284,Normal
+3151,15,912,DoS
+683,22,992,DoS
+3357,2,669,Probe
+1878,6,441,Probe
+1685,10,475,Probe
+1099,5,533,Probe
+1687,8,597,Probe
+3529,2,531,Probe
+2716,11,65,Normal
+1390,26,926,DoS
+2485,16,147,Brute Force
+3326,10,122,Normal
+4651,20,263,Brute Force
+2717,28,305,Brute Force
+740,22,116,Brute Force
+4657,28,443,Brute Force
+2051,10,577,Probe
+4202,6,426,Probe
+3611,17,391,Brute Force
+689,23,477,Brute Force
+748,23,926,DoS
+178,29,476,Brute Force
+2496,6,498,Probe
+3890,17,753,Brute Force
+864,27,428,Brute Force
+3599,1,796,Probe
+1045,5,907,DoS
+674,12,170,Normal
+4394,23,536,Brute Force
