@@ -1,69 +1,68 @@
 # 🛡️ AI-Powered Cybersecurity SOC Dashboard
-A real-world SOC simulation project using Machine Learning and Streamlit.
 
-## 🚀 Project Overview
-This project is an **AI-powered Security Operations Center (SOC) simulation system** that detects cyber threats using Machine Learning and visualizes security events through an interactive dashboard.
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-RandomForest-green)
+![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red)
+![Status](https://img.shields.io/badge/Project-Completed-brightgreen)
 
-It simulates real-world SOC environments used in companies like banks, IT firms, and cybersecurity organizations for **threat monitoring, anomaly detection, and incident analysis**.
+---
+
+## 🚀 Overview
+An AI-powered Security Operations Center (SOC) simulation system that detects cyber threats using Machine Learning and visualizes security events through an interactive dashboard.
+
+This project simulates real-world SOC environments used in cybersecurity companies for threat monitoring, anomaly detection, and incident analysis.
 
 ---
 
 ## 🎯 Problem Statement
-Traditional rule-based security systems fail to detect modern and evolving cyber attacks.
+Traditional rule-based security systems fail to detect modern cyber attacks.
 
-This project solves:
-- Detection of cyber attacks (DoS, Probe, Brute Force)
+This system solves:
+- Cyber attack detection (DoS, Probe, Brute Force)
 - Real-time anomaly detection in network traffic
-- Visualization of security events for analysts
-- Threat scoring for prioritization
+- Security event visualization
+- Threat prioritization using scoring
 
 ---
 
 ## ⚙️ Features
 
-✔ AI-based attack detection (ML model)  
-✔ SOC-style dashboard (Streamlit)  
-✔ Threat classification (Normal / Probe / DoS / etc.)  
+✔ AI-based attack classification  
+✔ SOC-style interactive dashboard  
 ✔ Threat scoring system  
-✔ Interactive sliders for simulation  
-✔ SOC analytics (traffic + attack visualization)  
-✔ Real-time simulation of network behavior  
+✔ Real-time simulation of network traffic  
+✔ Attack type prediction (Normal / DoS / Probe / etc.)  
+✔ Security analytics & visualization  
 
 ---
 
 ## 🧠 How It Works
 
-1. Network traffic data is simulated or loaded from dataset  
-2. Data is preprocessed and cleaned  
-3. ML model is trained using Scikit-learn  
-4. Incoming data is analyzed for anomalies  
-5. Model predicts type of attack  
-6. Dashboard visualizes results and threat score  
+Network Data → Preprocessing → Feature Engineering → ML Model → Prediction Engine → SOC Dashboard → Visualization
 
 ---
 
 ## 🏗️ Architecture
 
-Data (CICIDS / simulated logs)
+Network Traffic Data (CICIDS / Simulated Logs)
 ↓
-Preprocessing (Pandas, NumPy)
+Data Preprocessing (Pandas, NumPy)
 ↓
 Feature Engineering
 ↓
-ML Model (Random Forest / Classification)
+ML Model (Random Forest Classifier)
 ↓
 Prediction Engine
 ↓
-SOC Dashboard (Streamlit)
+Streamlit SOC Dashboard
 ↓
 Visualization & Alerts
-
 
 ---
 
 ## 🛠️ Tech Stack
 
-- Python  
+- Python 🐍  
 - Pandas  
 - NumPy  
 - Scikit-learn  
@@ -73,67 +72,75 @@ Visualization & Alerts
 
 ---
 
-## 📊 Dataset Used
-- CICIDS Dataset (or simulated network logs)
-- Features include:
-  - Packet size
-  - Request rate
-  - Failed logins
-  - Traffic behavior patterns
+## 📊 Dataset
+- CICIDS Dataset (or simulated network traffic logs)
+
+Features include:
+- Packet size
+- Request rate
+- Failed login attempts
+- Traffic behavior patterns
 
 ---
 
 ## 📦 Installation
 
 ```bash
-git clone https://github.com/vyawaha/ai-cyber-soc-system.git
+git clone https://github.com/your-username/ai-cyber-soc-system.git
 cd ai-cyber-soc-system
 
 pip install -r requirements.txt
 
-## ▶️ How to Run
-Train Model
+
+---
+
+▶️ How to Run
+1️⃣ Train Model
 python notebooks/src/train.py
-Run Dashboard
+2️⃣ Run Dashboard
 streamlit run dashboard/app.py
 
-## 📈 Sample Outputs
-✔ Attack Detection Result
-✔ SOC Dashboard Visualization
-✔ Traffic Spike Graph
-✔ Threat Score Meter
+---
+
+📈 ## Results
+✔ Attack detection output
+✔ SOC dashboard visualization
+✔ Traffic anomaly graphs
+✔ Threat scoring meter
 
 (Add screenshots in /images folder)
 
-## 📸 Screenshots
-Dashboard UI
-Threat Detection Output
-SOC Graphs
-Prediction Results
+---
 
-## 🧠 Key Learnings
+🧠 ## Key Learnings
 SOC workflow simulation
-ML for cybersecurity
+Machine Learning for cybersecurity
 End-to-end system design
 Data preprocessing for network logs
 Model deployment using Streamlit
 
-## 🔮 Future Improvements
+---
+
+🔮 ## Future Improvements
 Real-time log streaming (Kafka)
-ELK stack integration
-Geo-IP attack mapping
+ELK Stack integration
+Geo-IP attack tracking
 Docker deployment
 Cloud deployment (AWS / Azure)
 
-## 🙏 Acknowledgements
-Special thanks to Umesh Yadav Sir for guidance, motivation, and helping me think beyond academic projects toward real-world systems.
+---
 
-## 👨‍💻 Author
+🙏 ## Acknowledgements
+Special thanks to Umesh Yadav Sir for guidance, motivation, and helping me think beyond academic projects toward real-world systems
+
+---
+
+👨‍💻 Author
+Muktai Vyawahare
 AI/ML & Cybersecurity Enthusiast
-Built for learning, internships, and real-world SOC simulation.
+Built for internships, learning, and SOC simulation
 
-## 📌 Tags
-#AI #MachineLearning #CyberSecurity #SOC #Streamlit #DataScience #Python
+---
 
-
-
+📌 Tags
+#AI #MachineLearning #CyberSecurity #SOC #Streamlit #Python #DataScience
